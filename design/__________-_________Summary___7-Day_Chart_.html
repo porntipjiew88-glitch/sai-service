@@ -1,0 +1,689 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ไก่นำโชค — สรุปรายรับ-รายจ่าย</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="317ed7ec513f6b83===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'income': '#15803D',
+        'on-income': '#FFFFFF',
+        'income-container': '#DCFCE7',
+        'on-income-container': '#14532D',
+        'expense': '#B91C1C',
+        'on-expense': '#FFFFFF',
+        'expense-container': '#FEE2E2',
+        'on-expense-container': '#7F1D1D',
+        'brand-gold': '#FACC15',
+        'light-primary': '#A1000C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C81E1E',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#785A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDC425',
+        'light-on-secondary-container': '#251A00',
+        'light-tertiary': '#00508B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0069B3',
+        'light-on-tertiary-container': '#D7E6FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F7',
+        'light-on-background': '#281715',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#F2D3CF',
+        'light-surface-bright': '#FFF8F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0EE',
+        'light-surface-container': '#FFE9E6',
+        'light-surface-container-high': '#FFE2DE',
+        'light-surface-container-highest': '#FBDCD8',
+        'light-on-surface': '#281715',
+        'light-surface-variant': '#FFDAD6',
+        'light-on-surface-variant': '#5C403C',
+        'light-outline': '#906F6B',
+        'light-outline-variant': '#E5BDB8',
+        'light-inverse-surface': '#3F2C29',
+        'light-inverse-on-surface': '#FFEDEA',
+        'light-inverse-primary': '#FFB4AB',
+        'dark-primary': '#FFB4AB',
+        'dark-on-primary': '#690005',
+        'dark-primary-container': '#C81E1E',
+        'dark-on-primary-container': '#FFDDD9',
+        'dark-secondary': '#FFCA45',
+        'dark-on-secondary': '#3F2E00',
+        'dark-secondary-container': '#E4AE00',
+        'dark-on-secondary-container': '#5B4400',
+        'dark-tertiary': '#A0CAFF',
+        'dark-on-tertiary': '#003259',
+        'dark-tertiary-container': '#0069B3',
+        'dark-on-tertiary-container': '#D7E6FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1F0F0E',
+        'dark-on-background': '#FBDCD8',
+        'dark-surface': '#1F0F0E',
+        'dark-surface-dim': '#1F0F0E',
+        'dark-surface-bright': '#483432',
+        'dark-surface-container-lowest': '#190A09',
+        'dark-surface-container-low': '#281715',
+        'dark-surface-container': '#2C1B19',
+        'dark-surface-container-high': '#382523',
+        'dark-surface-container-highest': '#43302E',
+        'dark-on-surface': '#FBDCD8',
+        'dark-surface-variant': '#5C403C',
+        'dark-on-surface-variant': '#E5BDB8',
+        'dark-outline': '#AC8884',
+        'dark-outline-variant': '#5C403C',
+        'dark-inverse-surface': '#FBDCD8',
+        'dark-inverse-on-surface': '#3F2C29',
+        'dark-inverse-primary': '#BC1317',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Noto Sans Thai"', 'sans-serif'],
+        'headline': ['"Noto Sans Thai"', 'sans-serif'],
+        'title': ['"Noto Sans Thai"', 'sans-serif'],
+        'body': ['"Noto Sans Thai"', 'sans-serif'],
+        'label': ['"Noto Sans Thai"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;600;700&amp;family=Noto+Sans+Thai:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col max-w-5xl mx-auto bg-light-surface pb-24">
+
+    <!-- Shared Brand Header -->
+    <header class="sticky top-0 z-30 bg-light-primary text-light-on-primary shadow-sm border-b-4 border-brand-gold">
+      <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCItg9Y6CKL1XiHhnG9EF-OA7LxKWyn-qa5NqpWTe3rZ9nfjbg5Ln7rT72jDJewNZIkcWFKQ9DU9QMAfXg-8AkZOIJErM5KAPnpi8dPxEZBPqF5DYN8bZLSI7xw7BN27IUi6yT_nkomBRoGmVap6n_8isIUkm-V9MSrtgUKqrM57SBPasfdry07Z0ibOhb3BnSyi2SsesqTVZpAC6n45XVJbB28nmQxoZN_mQBJ9tRSUN60N51UvKC66GMO" alt="โลโก้บริษัท ไก่นำโชค จำกัด" class="w-10 h-10 rounded-full object-cover border-2 border-brand-gold shrink-0" data-stitch-original-src="cdd9196930969769===../../uploads/logo1_0-31c1f8.jpg">
+          <div class="min-w-0">
+            <h1 data-i18n="companyName" data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary truncate">บจก. ไก่นำโชค</h1>
+            <p data-i18n="headerSubtitle" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container opacity-90 truncate">บันทึกรายรับ-รายจ่าย &amp; เสนอราคา</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-xs shrink-0">
+          <!-- Language Switcher: TH / EN / MM -->
+          <div class="flex items-center bg-light-primary rounded-full p-0.5 border border-brand-gold/60" role="group" aria-label="Language Switcher">
+            <button type="button" onclick="setLang(&#39;th&#39;)" data-lang-btn="th" class="px-2 py-1 rounded-full font-label text-label-sm transition-colors duration-state-change">ไทย</button>
+            <button type="button" onclick="setLang(&#39;en&#39;)" data-lang-btn="en" class="px-2 py-1 rounded-full font-label text-label-sm transition-colors duration-state-change">EN</button>
+            <button type="button" onclick="setLang(&#39;mm&#39;)" data-lang-btn="mm" class="px-2 py-1 rounded-full font-label text-label-sm transition-colors duration-state-change">မြန်မာ</button>
+          </div>
+
+          <!-- Gmail / Firebase Status Link -->
+          <a href="../firebase-signin/FirebaseSignIn.html" aria-label="Gmail &amp; Firebase Sync" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">cloud_done</span>
+            <span id="headerUserBadge" class="hidden sm:inline">sai-sale-advice</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-gutter-lg py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Page Title + Quick Add Trigger -->
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="min-w-0">
+          <h2 data-i18n="pageTitle" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface">สรุปรายรับ-รายจ่าย</h2>
+          <p id="syncStatusText" data-i18n="syncLocal" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">บันทึกในเครื่อง + เชื่อมต่อ sai-sale-advice</p>
+        </div>
+        <button type="button" onclick="toggleQuickForm()" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="shrink-0 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_circle</span>
+          <span data-i18n="btnQuickAdd" data-design-text-token="label-md" class="font-label text-label-md whitespace-nowrap">บันทึกรายการ</span>
+        </button>
+      </div>
+
+      <!-- KPI Summary Cards -->
+      <section class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md" aria-label="Financial Summary">
+        <!-- Net Balance -->
+        <article data-component-id="card-kpi-primary" data-component-type="card" data-component-variant="filled" class="bg-light-primary text-light-on-primary rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-xs border-b-4 border-brand-gold">
+          <div class="flex items-center justify-between">
+            <span data-i18n="kpiNet" data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary-container">กำไรสุทธิ (ยอดคงเหลือ)</span>
+            <span class="material-symbols-outlined text-title-lg text-brand-gold" aria-hidden="true">account_balance_wallet</span>
+          </div>
+          <p id="kpiNetVal" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile tabular-nums">฿0.00</p>
+        </article>
+
+        <!-- Total Income & Total Expense side-by-side on mobile -->
+        <div class="grid grid-cols-2 sm:col-span-2 gap-gutter-md">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md shadow-sm flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-i18n="kpiIncome" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">รายรับรวม</span>
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-income-container text-income">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">trending_up</span>
+              </span>
+            </div>
+            <p id="kpiIncomeVal" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-income tabular-nums">฿0</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md shadow-sm flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-i18n="kpiExpense" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">รายจ่ายรวม</span>
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-expense-container text-expense">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">trending_down</span>
+              </span>
+            </div>
+            <p id="kpiExpenseVal" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-expense tabular-nums">฿0</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Quick Add Income / Expense Form (Collapsible, hidden by default for clean viewport) -->
+      <section id="quickFormPanel" class="hidden bg-light-surface-container-lowest border border-light-primary rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h3 data-i18n="formTitle" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">บันทึกรายรับ-รายจ่ายด่วน</h3>
+          <button type="button" onclick="toggleQuickForm()" aria-label="Close form" class="text-light-on-surface-variant hover:text-light-primary">
+            <span class="material-symbols-outlined">close</span>
+          </button>
+        </div>
+
+        <form onsubmit="saveQuickTransaction(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <div class="flex gap-gutter-sm sm:col-span-2">
+            <button type="button" id="typeBtnIncome" onclick="setFormType(&#39;income&#39;)" class="flex-1 py-gutter-sm rounded-md font-label text-label-lg border border-income bg-income text-on-income transition-colors duration-state-change">
+              <span data-i18n="typeIncome">รายรับ (Income)</span>
+            </button>
+            <button type="button" id="typeBtnExpense" onclick="setFormType(&#39;expense&#39;)" class="flex-1 py-gutter-sm rounded-md font-label text-label-lg border border-light-outline-variant bg-light-surface-container-low text-light-on-surface transition-colors duration-state-change">
+              <span data-i18n="typeExpense">รายจ่าย (Expense)</span>
+            </button>
+          </div>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-i18n="lblDesc" class="font-label text-label-md text-light-on-surface">รายละเอียด / ชื่อลูกค้า</span>
+            <input id="txDesc" type="text" required placeholder="เช่น ขายเนื้ออกไก่ 20 กก." class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-i18n="lblAmount" class="font-label text-label-md text-light-on-surface">จำนวนเงิน (บาท)</span>
+            <input id="txAmount" type="number" step="0.01" min="1" required placeholder="0.00" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-i18n="lblDate" class="font-label text-label-md text-light-on-surface">วันที่</span>
+            <input id="txDate" type="date" required class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <div class="flex items-end">
+            <button type="submit" class="w-full py-gutter-sm px-gutter-lg rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-i18n="btnSaveTx">บันทึกลงเครื่อง &amp; คลาวด์</span>
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- 7-Day Income vs Expense Bar Chart -->
+      <section data-component-id="card-chart" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <div>
+            <h3 data-i18n="chartTitle" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">กราฟแท่งสรุปรายรับ-รายจ่าย (7 วันล่าสุด)</h3>
+            <p data-i18n="chartSubtitle" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">เปรียบเทียบรายรับและรายจ่ายย้อนหลัง 7 วัน</p>
+          </div>
+          <div class="flex items-center gap-gutter-md">
+            <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-on-surface">
+              <span class="w-3 h-3 rounded-sm bg-income inline-block"></span>
+              <span data-i18n="legendIncome">รายรับ</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-on-surface">
+              <span class="w-3 h-3 rounded-sm bg-expense inline-block"></span>
+              <span data-i18n="legendExpense">รายจ่าย</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Responsive SVG Bar Chart Container -->
+        <div id="barChartContainer" class="w-full overflow-x-auto">
+          <!-- Rendered dynamically by JS -->
+        </div>
+      </section>
+
+      <!-- Recent Transactions Ledger -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h3 data-i18n="recentTitle" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">รายการล่าสุด</h3>
+          <div class="flex items-center gap-gutter-xs" role="group" aria-label="Filter transactions">
+            <button type="button" onclick="setFilter(&#39;all&#39;)" data-filter-btn="all" class="px-gutter-md py-gutter-xs rounded-full font-label text-label-sm bg-light-primary text-light-on-primary">
+              <span data-i18n="filterAll">ทั้งหมด</span>
+            </button>
+            <button type="button" onclick="setFilter(&#39;income&#39;)" data-filter-btn="income" class="px-gutter-md py-gutter-xs rounded-full font-label text-label-sm bg-light-surface-container text-light-on-surface-variant">
+              <span data-i18n="filterIncome">รายรับ</span>
+            </button>
+            <button type="button" onclick="setFilter(&#39;expense&#39;)" data-filter-btn="expense" class="px-gutter-md py-gutter-xs rounded-full font-label text-label-sm bg-light-surface-container text-light-on-surface-variant">
+              <span data-i18n="filterExpense">รายจ่าย</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="txList" class="flex flex-col gap-gutter-sm">
+          <!-- Populated by JS from localStorage -->
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared 5-Tab Bottom Navigation Bar -->
+    <nav class="fixed bottom-0 inset-x-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant shadow-sm" aria-label="Main Navigation">
+      <div class="max-w-5xl mx-auto grid grid-cols-5 h-16">
+        <a href="../dashboard-summary/DashboardSummary.html" class="flex flex-col items-center justify-center gap-0.5 text-light-primary border-t-2 border-light-primary bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bar_chart</span>
+          <span data-i18n="navSummary" data-design-text-token="label-sm" class="font-label text-label-sm">สรุปยอด</span>
+        </a>
+        <a href="../product-order/ProductOrder.html" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_basket</span>
+          <span data-i18n="navProducts" data-design-text-token="label-sm" class="font-label text-label-sm">เลือกซื้อ</span>
+        </a>
+        <a href="../orders/Orders.html" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">receipt_long</span>
+          <span data-i18n="navOrders" data-design-text-token="label-sm" class="font-label text-label-sm">ออเดอร์</span>
+        </a>
+        <a href="../quotation-builder/QuotationBuilder.html" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">description</span>
+          <span data-i18n="navQuotation" data-design-text-token="label-sm" class="font-label text-label-sm">เสนอราคา</span>
+        </a>
+        <a href="../firebase-signin/FirebaseSignIn.html" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">account_circle</span>
+          <span data-i18n="navAccount" data-design-text-token="label-sm" class="font-label text-label-sm">บัญชี</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    // Safe localStorage wrapper for sandboxed srcdoc & normal browsers
+    const SafeStorage = {
+      get(key, fallback) {
+        try {
+          const v = localStorage.getItem(key);
+          return v ? JSON.parse(v) : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      },
+      set(key, val) {
+        try {
+          localStorage.setItem(key, JSON.stringify(val));
+        } catch (e) {}
+      }
+    };
+
+    // Translations: Thai (th), English (en), Myanmar (mm)
+    const I18N = {
+      th: {
+        companyName: "บจก. ไก่นำโชค",
+        headerSubtitle: "บันทึกรายรับ-รายจ่าย & เสนอราคา",
+        pageTitle: "สรุปรายรับ-รายจ่าย",
+        syncLocal: "บันทึกในเครื่อง + เชื่อมต่อ sai-sale-advice",
+        btnQuickAdd: "บันทึกรายการ",
+        kpiNet: "กำไรสุทธิ (ยอดคงเหลือ)",
+        kpiIncome: "รายรับรวม",
+        kpiExpense: "รายจ่ายรวม",
+        formTitle: "บันทึกรายรับ-รายจ่ายด่วน",
+        typeIncome: "รายรับ (Income)",
+        typeExpense: "รายจ่าย (Expense)",
+        lblDesc: "รายละเอียด / ชื่อลูกค้า",
+        lblAmount: "จำนวนเงิน (บาท)",
+        lblDate: "วันที่",
+        btnSaveTx: "บันทึกลงเครื่อง & คลาวด์",
+        chartTitle: "กราฟแท่งสรุปรายรับ-รายจ่าย (7 วันล่าสุด)",
+        chartSubtitle: "เปรียบเทียบรายรับและรายจ่ายย้อนหลัง 7 วัน",
+        legendIncome: "รายรับ",
+        legendExpense: "รายจ่าย",
+        recentTitle: "รายการล่าสุด",
+        filterAll: "ทั้งหมด",
+        filterIncome: "รายรับ",
+        filterExpense: "รายจ่าย",
+        navSummary: "สรุปยอด",
+        navProducts: "เลือกซื้อ",
+        navOrders: "ออเดอร์",
+        navQuotation: "เสนอราคา",
+        navAccount: "บัญชี",
+        emptyList: "ยังไม่มีรายการในหมวดนี้",
+        badgeIncome: "รายรับ",
+        badgeExpense: "รายจ่าย"
+      },
+      en: {
+        companyName: "Kai Nam Chok Co., Ltd.",
+        headerSubtitle: "Income, Expense & Quotation",
+        pageTitle: "Income & Expense Summary",
+        syncLocal: "Saved locally + Firebase sai-sale-advice",
+        btnQuickAdd: "Add Entry",
+        kpiNet: "Net Profit (Balance)",
+        kpiIncome: "Total Income",
+        kpiExpense: "Total Expense",
+        formTitle: "Quick Income / Expense Entry",
+        typeIncome: "Income",
+        typeExpense: "Expense",
+        lblDesc: "Description / Customer",
+        lblAmount: "Amount (THB)",
+        lblDate: "Date",
+        btnSaveTx: "Save Locally & Sync",
+        chartTitle: "7-Day Income vs Expense Chart",
+        chartSubtitle: "Daily comparison over the last 7 days",
+        legendIncome: "Income",
+        legendExpense: "Expense",
+        recentTitle: "Recent Transactions",
+        filterAll: "All",
+        filterIncome: "Income",
+        filterExpense: "Expense",
+        navSummary: "Summary",
+        navProducts: "Shop",
+        navOrders: "Orders",
+        navQuotation: "Quotes",
+        navAccount: "Account",
+        emptyList: "No transactions in this filter",
+        badgeIncome: "Income",
+        badgeExpense: "Expense"
+      },
+      mm: {
+        companyName: "Kai Nam Chok Co., Ltd.",
+        headerSubtitle: "ဝင်ငွေ/ထွက်ငွေ နှင့် ဈေးနှုန်းလွှာ",
+        pageTitle: "ဝင်ငွေနှင့် ထွက်ငွေ အကျဉ်းချုပ်",
+        syncLocal: "စက်ထဲတွင်သိမ်းပြီး + sai-sale-advice",
+        btnQuickAdd: "စာရင်းသွင်းရန်",
+        kpiNet: "အသားတင်အမြတ် (လက်ကျန်)",
+        kpiIncome: "စုစုပေါင်း ဝင်ငွေ",
+        kpiExpense: "စုစုပေါင်း ထွက်ငွေ",
+        formTitle: "ဝင်ငွေ/ထွက်ငွေ အမြန်ထည့်ရန်",
+        typeIncome: "ဝင်ငွေ (Income)",
+        typeExpense: "ထွက်ငွေ (Expense)",
+        lblDesc: "အကြောင်းအရာ / ဖောက်သည်အမည်",
+        lblAmount: "ငွေပမာဏ (ဘတ်)",
+        lblDate: "ရက်စွဲ",
+        btnSaveTx: "သိမ်းဆည်းမည်",
+        chartTitle: "နောက်ဆုံး ၇ ရက် ဝင်ငွေ/ထွက်ငွေ ဇယား",
+        chartSubtitle: "၇ ရက်အတွင်း နေ့စဉ် နှိုင်းယှဉ်ချက်",
+        legendIncome: "ဝင်ငွေ",
+        legendExpense: "ထွက်ငွေ",
+        recentTitle: "နောက်ဆုံးစာရင်းများ",
+        filterAll: "အားလုံး",
+        filterIncome: "ဝင်ငွေ",
+        filterExpense: "ထွက်ငွေ",
+        navSummary: "အကျဉ်းချုပ်",
+        navProducts: "ဝယ်ယူရန်",
+        navOrders: "အော်ဒါ",
+        navQuotation: "ဈေးနှုန်းလွှာ",
+        navAccount: "အကောင့်",
+        emptyList: "စာရင်းမရှိသေးပါ",
+        badgeIncome: "ဝင်ငွေ",
+        badgeExpense: "ထွက်ငွေ"
+      }
+    };
+
+    function getLastNDates(n) {
+      const dates = [];
+      const today = new Date();
+      for (let i = n - 1; i >= 0; i--) {
+        const d = new Date(today);
+        d.setDate(today.getDate() - i);
+        dates.push(d.toISOString().slice(0, 10));
+      }
+      return dates;
+    }
+
+    const last7 = getLastNDates(7);
+    const SEED_TRANSACTIONS = [
+      { id: "tx-1", type: "income", desc: "T-เนื้ออกเดี่ยว 5KG/ถุง (40 ถุง) - ร้านข้าวมันไก่เจ๊พร", amount: 14800, date: last7[6] },
+      { id: "tx-2", type: "expense", desc: "ค่าน้ำแข็งและค่าขนส่งรอบเช้า", amount: 2450, date: last7[6] },
+      { id: "tx-3", type: "income", desc: "T-ปีกกลาง 5KG/ถุง (20 ถุง) - ตลาดเพชรสยาม 3", amount: 12300, date: last7[5] },
+      { id: "tx-4", type: "expense", desc: "ซื้อถุงแพ็คและบรรจุภัณฑ์", amount: 3100, date: last7[4] },
+      { id: "tx-5", type: "income", desc: "ไก่ย่างเขาสวนกวาง (หมักหนีบไม้) 150 ตัว", amount: 16500, date: last7[3] },
+      { id: "tx-6", type: "income", desc: "T-น่องติดสะโพก 5KG/ถุง (30 ถุง) - ครัวบางใหญ่", amount: 13050, date: last7[2] },
+      { id: "tx-7", type: "expense", desc: "ค่าวัตถุดิบไก่สดเข้าคลัง", amount: 18200, date: last7[1] },
+      { id: "tx-8", type: "income", desc: "T-สันใน 5KG/ถุง (25 ถุง) - Marsi Hotel", amount: 11125, date: last7[0] }
+    ];
+
+    let currentLang = SafeStorage.get("knk_lang_v1", "th");
+    let currentFilter = "all";
+    let formType = "income";
+    let transactions = SafeStorage.get("knk_transactions_v1", null);
+    if (!transactions || !Array.isArray(transactions) || transactions.length === 0) {
+      transactions = SEED_TRANSACTIONS;
+      SafeStorage.set("knk_transactions_v1", transactions);
+    }
+
+    function setLang(lang) {
+      currentLang = lang;
+      SafeStorage.set("knk_lang_v1", lang);
+      document.documentElement.lang = lang === "mm" ? "my" : lang;
+      document.querySelectorAll("[data-lang-btn]").forEach(btn => {
+        const active = btn.getAttribute("data-lang-btn") === lang;
+        btn.className = active
+          ? "px-2 py-1 rounded-full font-label text-label-sm bg-light-secondary-container text-light-on-secondary-container transition-colors duration-state-change"
+          : "px-2 py-1 rounded-full font-label text-label-sm text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change";
+      });
+      const dict = I18N[lang] || I18N.th;
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+      renderAll();
+    }
+
+    function toggleQuickForm() {
+      const panel = document.getElementById("quickFormPanel");
+      panel.classList.toggle("hidden");
+      const dateInput = document.getElementById("txDate");
+      if (!dateInput.value) dateInput.value = new Date().toISOString().slice(0, 10);
+    }
+
+    function setFormType(type) {
+      formType = type;
+      const incBtn = document.getElementById("typeBtnIncome");
+      const expBtn = document.getElementById("typeBtnExpense");
+      if (type === "income") {
+        incBtn.className = "flex-1 py-gutter-sm rounded-md font-label text-label-lg border border-income bg-income text-on-income transition-colors duration-state-change";
+        expBtn.className = "flex-1 py-gutter-sm rounded-md font-label text-label-lg border border-light-outline-variant bg-light-surface-container-low text-light-on-surface transition-colors duration-state-change";
+      } else {
+        expBtn.className = "flex-1 py-gutter-sm rounded-md font-label text-label-lg border border-expense bg-expense text-on-expense transition-colors duration-state-change";
+        incBtn.className = "flex-1 py-gutter-sm rounded-md font-label text-label-lg border border-light-outline-variant bg-light-surface-container-low text-light-on-surface transition-colors duration-state-change";
+      }
+    }
+
+    function saveQuickTransaction(e) {
+      e.preventDefault();
+      const desc = document.getElementById("txDesc").value.trim();
+      const amount = parseFloat(document.getElementById("txAmount").value);
+      const date = document.getElementById("txDate").value || new Date().toISOString().slice(0, 10);
+      if (!desc || isNaN(amount) || amount <= 0) return;
+      transactions.unshift({
+        id: "tx-" + Date.now(),
+        type: formType,
+        desc,
+        amount,
+        date
+      });
+      SafeStorage.set("knk_transactions_v1", transactions);
+      document.getElementById("txDesc").value = "";
+      document.getElementById("txAmount").value = "";
+      document.getElementById("quickFormPanel").classList.add("hidden");
+      renderAll();
+    }
+
+    function deleteTx(id) {
+      transactions = transactions.filter(t => t.id !== id);
+      SafeStorage.set("knk_transactions_v1", transactions);
+      renderAll();
+    }
+
+    function setFilter(f) {
+      currentFilter = f;
+      document.querySelectorAll("[data-filter-btn]").forEach(btn => {
+        const active = btn.getAttribute("data-filter-btn") === f;
+        btn.className = active
+          ? "px-gutter-md py-gutter-xs rounded-full font-label text-label-sm bg-light-primary text-light-on-primary"
+          : "px-gutter-md py-gutter-xs rounded-full font-label text-label-sm bg-light-surface-container text-light-on-surface-variant";
+      });
+      renderTransactions();
+    }
+
+    function formatTHB(n) {
+      return "฿" + Number(n || 0).toLocaleString("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 2 });
+    }
+
+    function renderKPIs() {
+      let inc = 0, exp = 0;
+      transactions.forEach(t => {
+        if (t.type === "income") inc += Number(t.amount);
+        else exp += Number(t.amount);
+      });
+      document.getElementById("kpiIncomeVal").textContent = formatTHB(inc);
+      document.getElementById("kpiExpenseVal").textContent = formatTHB(exp);
+      document.getElementById("kpiNetVal").textContent = formatTHB(inc - exp);
+    }
+
+    function render7DayBarChart() {
+      const days = getLastNDates(7);
+      const dayStats = days.map(d => {
+        let inc = 0, exp = 0;
+        transactions.forEach(t => {
+          if (t.date === d) {
+            if (t.type === "income") inc += Number(t.amount);
+            else exp += Number(t.amount);
+          }
+        });
+        return { date: d, label: d.slice(8, 10) + "/" + d.slice(5, 7), inc, exp };
+      });
+
+      const maxVal = Math.max(1000, ...dayStats.map(s => Math.max(s.inc, s.exp)));
+      const chartH = 140;
+      const colW = 48;
+      const totalW = dayStats.length * colW + 24;
+
+      let barsSvg = "";
+      dayStats.forEach((s, idx) => {
+        const xBase = 16 + idx * colW;
+        const incH = Math.round((s.inc / maxVal) * chartH);
+        const expH = Math.round((s.exp / maxVal) * chartH);
+        const incY = chartH - incH + 16;
+        const expY = chartH - expH + 16;
+
+        barsSvg += `
+          <g>
+            <rect x="${xBase}" y="${incY}" width="14" height="${Math.max(2, incH)}" rx="3" fill="#15803D"></rect>
+            <rect x="${xBase + 16}" y="${expY}" width="14" height="${Math.max(2, expH)}" rx="3" fill="#B91C1C"></rect>
+            <text x="${xBase + 15}" y="${chartH + 34}" text-anchor="middle" font-size="11" font-family="Red Hat Mono, monospace" fill="#5C403C">${s.label}</text>
+          </g>
+        `;
+      });
+
+      document.getElementById("barChartContainer").innerHTML = `
+        <svg viewBox="0 0 ${totalW} ${chartH + 44}" class="w-full h-auto min-w-[320px]" role="img" aria-label="7-Day Income and Expense Bar Chart">
+          <line x1="8" y1="${chartH + 16}" x2="${totalW - 8}" y2="${chartH + 16}" stroke="#E5BDB8" stroke-width="1" />
+          <line x1="8" y1="${Math.round(chartH / 2) + 16}" x2="${totalW - 8}" y2="${Math.round(chartH / 2) + 16}" stroke="#FFE9E6" stroke-width="1" stroke-dasharray="4 4" />
+          ${barsSvg}
+        </svg>
+      `;
+    }
+
+    function renderTransactions() {
+      const dict = I18N[currentLang] || I18N.th;
+      const list = transactions.filter(t => currentFilter === "all" || t.type === currentFilter);
+      const container = document.getElementById("txList");
+
+      if (list.length === 0) {
+        container.innerHTML = `<div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-xl text-center font-body text-body-md text-light-on-surface-variant">${dict.emptyList}</div>`;
+        return;
+      }
+
+      container.innerHTML = list.map(t => {
+        const isInc = t.type === "income";
+        const badgeClass = isInc ? "bg-income-container text-on-income-container" : "bg-expense-container text-on-expense-container";
+        const amtClass = isInc ? "text-income" : "text-expense";
+        const sign = isInc ? "+" : "-";
+        const badgeText = isInc ? dict.badgeIncome : dict.badgeExpense;
+        return `
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="min-w-0 flex-1 flex flex-col gap-0.5">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="px-2 py-0.5 rounded-full font-label text-label-sm ${badgeClass}">${badgeText}</span>
+                <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums">${t.date}</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface truncate">${t.desc}</p>
+            </div>
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <span class="font-mono text-title-md ${amtClass} tabular-nums">${sign}${formatTHB(t.amount)}</span>
+              <button type="button" onclick="deleteTx('${t.id}')" aria-label="Delete" class="p-1 text-light-outline hover:text-expense">
+                <span class="material-symbols-outlined text-title-md">delete</span>
+              </button>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function renderAll() {
+      renderKPIs();
+      render7DayBarChart();
+      renderTransactions();
+      const user = SafeStorage.get("knk_user_v1", null);
+      if (user && user.email) {
+        document.getElementById("headerUserBadge").textContent = user.email.split("@")[0];
+      }
+    }
+
+    setLang(currentLang);
+  </script>
+
+
+</body></html>

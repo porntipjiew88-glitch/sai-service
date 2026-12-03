@@ -1,0 +1,135 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-income: #15803D;
+  --color-on-income: #FFFFFF;
+  --color-income-container: #DCFCE7;
+  --color-on-income-container: #14532D;
+
+  --color-expense: #B91C1C;
+  --color-on-expense: #FFFFFF;
+  --color-expense-container: #FEE2E2;
+  --color-on-expense-container: #7F1D1D;
+
+  --color-brand-gold: #FACC15;
+
+  --color-light-primary: #A1000C;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #C81E1E;
+  --color-light-on-primary-container: #FFFFFF;
+
+  --color-light-secondary: #785A00;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FDC425;
+  --color-light-on-secondary-container: #251A00;
+
+  --color-light-tertiary: #00508B;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #0069B3;
+  --color-light-on-tertiary-container: #D7E6FF;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #FFF8F7;
+  --color-light-on-background: #281715;
+  --color-light-surface: #FFF8F7;
+  --color-light-surface-dim: #F2D3CF;
+  --color-light-surface-bright: #FFF8F7;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FFF0EE;
+  --color-light-surface-container: #FFE9E6;
+  --color-light-surface-container-high: #FFE2DE;
+  --color-light-surface-container-highest: #FBDCD8;
+  --color-light-on-surface: #281715;
+  --color-light-surface-variant: #FFDAD6;
+  --color-light-on-surface-variant: #5C403C;
+  --color-light-outline: #906F6B;
+  --color-light-outline-variant: #E5BDB8;
+  --color-light-inverse-surface: #3F2C29;
+  --color-light-inverse-on-surface: #FFEDEA;
+  --color-light-inverse-primary: #FFB4AB;
+
+  --color-dark-primary: #FFB4AB;
+  --color-dark-on-primary: #690005;
+  --color-dark-primary-container: #C81E1E;
+  --color-dark-on-primary-container: #FFDDD9;
+
+  --color-dark-secondary: #FFCA45;
+  --color-dark-on-secondary: #3F2E00;
+  --color-dark-secondary-container: #E4AE00;
+  --color-dark-on-secondary-container: #5B4400;
+
+  --color-dark-tertiary: #A0CAFF;
+  --color-dark-on-tertiary: #003259;
+  --color-dark-tertiary-container: #0069B3;
+  --color-dark-on-tertiary-container: #D7E6FF;
+
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+
+  --color-dark-background: #1F0F0E;
+  --color-dark-on-background: #FBDCD8;
+  --color-dark-surface: #1F0F0E;
+  --color-dark-surface-dim: #1F0F0E;
+  --color-dark-surface-bright: #483432;
+  --color-dark-surface-container-lowest: #190A09;
+  --color-dark-surface-container-low: #281715;
+  --color-dark-surface-container: #2C1B19;
+  --color-dark-surface-container-high: #382523;
+  --color-dark-surface-container-highest: #43302E;
+  --color-dark-on-surface: #FBDCD8;
+  --color-dark-surface-variant: #5C403C;
+  --color-dark-on-surface-variant: #E5BDB8;
+  --color-dark-outline: #AC8884;
+  --color-dark-outline-variant: #5C403C;
+  --color-dark-inverse-surface: #FBDCD8;
+  --color-dark-inverse-on-surface: #3F2C29;
+  --color-dark-inverse-primary: #BC1317;
+
+  --font-display: "Noto Sans Thai", "Noto Sans Myanmar", sans-serif;
+  --font-headline: "Noto Sans Thai", "Noto Sans Myanmar", sans-serif;
+  --font-title: "Noto Sans Thai", "Noto Sans Myanmar", sans-serif;
+  --font-body: "Noto Sans Thai", "Noto Sans Myanmar", sans-serif;
+  --font-label: "Noto Sans Thai", "Noto Sans Myanmar", sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-section: 32px;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+}

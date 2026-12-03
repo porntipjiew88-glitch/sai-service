@@ -1,0 +1,6 @@
+{
+  "name": "ไก่นำโชค — บันทึกรายรับ-รายจ่าย & เสนอราคา",
+  "description": "ระบบบันทึกรายรับ-รายจ่าย สั่งซื้อสินค้า จัดการออเดอร์ และออกใบเสนอราคาสำหรับ บจก. ไก่นำโชค (ไทย / English / မြန်မာ)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
